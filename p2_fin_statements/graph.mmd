@@ -1,0 +1,36 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	understand(understand)
+	refuse(refuse)
+	analyse(analyse)
+	supervisor(supervisor)
+	writer(writer)
+	guardrail(guardrail)
+	human_review(human_review)
+	finalize(finalize)
+	numbers(numbers)
+	notes(notes)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> understand;
+	analyse --> supervisor;
+	guardrail -.-> finalize;
+	guardrail -.-> human_review;
+	human_review --> finalize;
+	notes --> supervisor;
+	numbers --> supervisor;
+	supervisor -.-> notes;
+	supervisor -.-> numbers;
+	supervisor -.-> writer;
+	understand -.-> analyse;
+	understand -.-> refuse;
+	writer --> guardrail;
+	finalize --> __end__;
+	refuse --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc

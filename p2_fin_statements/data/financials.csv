@@ -1,0 +1,67 @@
+company,company_name,year,statement,item,value_rs_crore
+KAVERI,Kaveri Textiles Ltd,FY24,P&L,Revenue,1420
+KAVERI,Kaveri Textiles Ltd,FY24,P&L,EBITDA,185
+KAVERI,Kaveri Textiles Ltd,FY24,P&L,Interest,42
+KAVERI,Kaveri Textiles Ltd,FY24,P&L,Net Profit,68
+KAVERI,Kaveri Textiles Ltd,FY24,Balance Sheet,Current Assets,610
+KAVERI,Kaveri Textiles Ltd,FY24,Balance Sheet,Current Liabilities,520
+KAVERI,Kaveri Textiles Ltd,FY24,Balance Sheet,Total Debt,480
+KAVERI,Kaveri Textiles Ltd,FY24,Balance Sheet,Equity,640
+KAVERI,Kaveri Textiles Ltd,FY24,Balance Sheet,Cash,55
+KAVERI,Kaveri Textiles Ltd,FY24,Cash Flow,Operating Cash Flow,120
+KAVERI,Kaveri Textiles Ltd,FY24,Cash Flow,Capex,90
+KAVERI,Kaveri Textiles Ltd,FY25,P&L,Revenue,1365
+KAVERI,Kaveri Textiles Ltd,FY25,P&L,EBITDA,150
+KAVERI,Kaveri Textiles Ltd,FY25,P&L,Interest,61
+KAVERI,Kaveri Textiles Ltd,FY25,P&L,Net Profit,31
+KAVERI,Kaveri Textiles Ltd,FY25,Balance Sheet,Current Assets,590
+KAVERI,Kaveri Textiles Ltd,FY25,Balance Sheet,Current Liabilities,585
+KAVERI,Kaveri Textiles Ltd,FY25,Balance Sheet,Total Debt,610
+KAVERI,Kaveri Textiles Ltd,FY25,Balance Sheet,Equity,665
+KAVERI,Kaveri Textiles Ltd,FY25,Balance Sheet,Cash,32
+KAVERI,Kaveri Textiles Ltd,FY25,Cash Flow,Operating Cash Flow,64
+KAVERI,Kaveri Textiles Ltd,FY25,Cash Flow,Capex,140
+KAVERI,Kaveri Textiles Ltd,FY26,P&L,Revenue,1240
+KAVERI,Kaveri Textiles Ltd,FY26,P&L,EBITDA,112
+KAVERI,Kaveri Textiles Ltd,FY26,P&L,Interest,78
+KAVERI,Kaveri Textiles Ltd,FY26,P&L,Net Profit,-14
+KAVERI,Kaveri Textiles Ltd,FY26,Balance Sheet,Current Assets,560
+KAVERI,Kaveri Textiles Ltd,FY26,Balance Sheet,Current Liabilities,640
+KAVERI,Kaveri Textiles Ltd,FY26,Balance Sheet,Total Debt,735
+KAVERI,Kaveri Textiles Ltd,FY26,Balance Sheet,Equity,650
+KAVERI,Kaveri Textiles Ltd,FY26,Balance Sheet,Cash,18
+KAVERI,Kaveri Textiles Ltd,FY26,Cash Flow,Operating Cash Flow,-22
+KAVERI,Kaveri Textiles Ltd,FY26,Cash Flow,Capex,95
+SAHYADRI,Sahyadri Foods Ltd,FY24,P&L,Revenue,860
+SAHYADRI,Sahyadri Foods Ltd,FY24,P&L,EBITDA,112
+SAHYADRI,Sahyadri Foods Ltd,FY24,P&L,Interest,9
+SAHYADRI,Sahyadri Foods Ltd,FY24,P&L,Net Profit,58
+SAHYADRI,Sahyadri Foods Ltd,FY24,Balance Sheet,Current Assets,340
+SAHYADRI,Sahyadri Foods Ltd,FY24,Balance Sheet,Current Liabilities,190
+SAHYADRI,Sahyadri Foods Ltd,FY24,Balance Sheet,Total Debt,120
+SAHYADRI,Sahyadri Foods Ltd,FY24,Balance Sheet,Equity,410
+SAHYADRI,Sahyadri Foods Ltd,FY24,Balance Sheet,Cash,70
+SAHYADRI,Sahyadri Foods Ltd,FY24,Cash Flow,Operating Cash Flow,92
+SAHYADRI,Sahyadri Foods Ltd,FY24,Cash Flow,Capex,40
+SAHYADRI,Sahyadri Foods Ltd,FY25,P&L,Revenue,948
+SAHYADRI,Sahyadri Foods Ltd,FY25,P&L,EBITDA,129
+SAHYADRI,Sahyadri Foods Ltd,FY25,P&L,Interest,8
+SAHYADRI,Sahyadri Foods Ltd,FY25,P&L,Net Profit,69
+SAHYADRI,Sahyadri Foods Ltd,FY25,Balance Sheet,Current Assets,372
+SAHYADRI,Sahyadri Foods Ltd,FY25,Balance Sheet,Current Liabilities,205
+SAHYADRI,Sahyadri Foods Ltd,FY25,Balance Sheet,Total Debt,110
+SAHYADRI,Sahyadri Foods Ltd,FY25,Balance Sheet,Equity,470
+SAHYADRI,Sahyadri Foods Ltd,FY25,Balance Sheet,Cash,84
+SAHYADRI,Sahyadri Foods Ltd,FY25,Cash Flow,Operating Cash Flow,101
+SAHYADRI,Sahyadri Foods Ltd,FY25,Cash Flow,Capex,52
+SAHYADRI,Sahyadri Foods Ltd,FY26,P&L,Revenue,1052
+SAHYADRI,Sahyadri Foods Ltd,FY26,P&L,EBITDA,148
+SAHYADRI,Sahyadri Foods Ltd,FY26,P&L,Interest,7
+SAHYADRI,Sahyadri Foods Ltd,FY26,P&L,Net Profit,81
+SAHYADRI,Sahyadri Foods Ltd,FY26,Balance Sheet,Current Assets,410
+SAHYADRI,Sahyadri Foods Ltd,FY26,Balance Sheet,Current Liabilities,220
+SAHYADRI,Sahyadri Foods Ltd,FY26,Balance Sheet,Total Debt,95
+SAHYADRI,Sahyadri Foods Ltd,FY26,Balance Sheet,Equity,540
+SAHYADRI,Sahyadri Foods Ltd,FY26,Balance Sheet,Cash,102
+SAHYADRI,Sahyadri Foods Ltd,FY26,Cash Flow,Operating Cash Flow,118
+SAHYADRI,Sahyadri Foods Ltd,FY26,Cash Flow,Capex,60
